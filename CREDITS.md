@@ -14,6 +14,7 @@ Real recordings under free licences: CC0 / public domain, CC BY and one MIT sour
 - **electric gate open.wav** by gecop, CC0, https://freesound.org/s/545024/. Used for: gate_motor.
 - **car windscreen wipers.wav** by vestibule-door, CC0, https://freesound.org/s/668988/. Used for: wiper_out, wiper_back.
 - **Old alarm clock (ticking and ringing)** by PlayPauseAndRewind, CC0, https://freesound.org/s/132340/. Used for: clock_ring, clock_end.
+- **CarAlarm.wav** by Jlew, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/Jlew/sounds/53840/, trimmed. Used for: car_alarm.
 - **clock / music-box spring mechanism wind-up** by OrbitalChiller, CC0, https://freesound.org/s/171233/. Used for: clock_wind.
 - **road flare ignite burns.wav** by frankelmedico, CC0, https://freesound.org/s/348767/. Used for: flare_burn.
 - **Sloshes In Big Bottle FF266.aif** by martinimeniscus, CC0, https://freesound.org/s/199451/. Used for: can_slosh.

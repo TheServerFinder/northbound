@@ -10,16 +10,17 @@
   @font-face { font-family: "Jersey 10"; src: url("jersey-10-latin-400-normal.woff2"); }
   @font-face { font-family: VT323; src: url("vt323-latin-400-normal.woff2"); }
   * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; padding: 8vh 24px; background: #0a0d14; color: #e9dcb4; font: 24px/1.25 VT323, monospace; }
-  main { max-width: 640px; margin: auto; }
-  h1 { font: 400 clamp(72px, 18vw, 128px)/.8 "Jersey 10"; margin: 0 0 20px; }
-  p { margin: 0 0 16px; color: #9aa6b8; }
+  body { margin: 0; min-height: 100vh; padding: 8vh 24px; background: linear-gradient(90deg, #070a12f2, #070a12b8 45%, #070a1233), #0a0d14 url(aurora.webp) 68% 50%/cover fixed; color: #e9dcb4; font: 24px/1.25 VT323, monospace; }
+  main { max-width: 640px; margin: 0 auto 0 max(0px, 7vw); }
+  h1 { margin: 0 0 16px; }
+  h1 img { display: block; width: 640px; height: auto; max-width: 106%; margin-left: -5.7%; image-rendering: pixelated; }
+  p { margin: 0 0 16px; color: #b4bfce; }
   .pick { display: flex; flex-wrap: wrap; gap: 8px; margin: 40px 0 24px; }
   .pick button { font: 400 28px/1 "Jersey 10"; padding: 10px 20px 12px; border: 2px solid #3a4458; background: none; color: #e9dcb4; cursor: pointer; }
   .pick button:hover { border-color: #e9dcb4; }
   .pick button[aria-pressed=true] { border-color: #e9dcb4; background: #1a2130; }
-  .get { display: inline-block; font: 400 40px/1 "Jersey 10"; padding: 14px 32px 16px; margin-bottom: 24px; background: #e9dcb4; color: #0b0f18; text-decoration: none; }
-  .get:hover { background: #fff; }
+  .get { display: inline-block; font: 400 40px/1 "Jersey 10"; padding: 14px 32px 16px; margin-bottom: 24px; background: #e0593a; color: #fff; box-shadow: inset 0 -5px #a23a22; text-decoration: none; }
+  .get:hover { background: #f56a48; }
   a { color: #b9d4e6; }
   :focus-visible { outline: 2px solid #b9d4e6; outline-offset: 3px; }
   code { color: #e9dcb4; overflow-wrap: anywhere; }
@@ -27,7 +28,7 @@
 </head>
 <body>
 <main>
-<h1>Northbound</h1>
+<h1><img src="logo.png" alt="Northbound" width="640" height="160"></h1>
 <p>Co-op zombie survival on a train through a dead winter.</p>
 <div class="pick" role="group" aria-label="Your device">
   <button type="button" data-os="win">Windows</button><button type="button" data-os="mac">Mac</button><button type="button" data-os="linux">Linux</button>

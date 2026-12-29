@@ -18,5 +18,5 @@ The first time you open it:
   scroll down and click **Open Anyway**.
 - **Linux AppImage**: allow it to run as a program first (`chmod +x Northbound-Linux.AppImage`).
 
-The launcher downloads the game, and gets each new version when you open it. Credits for sounds and models are in
+The launcher downloads the game, and gets each new version when you open it. Credits are in
 [CREDITS.md](CREDITS.md).

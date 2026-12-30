@@ -42,11 +42,13 @@
 <script>
 const FILES = "https://github.com/TheServerFinder/northbound/releases/latest/download/", $ = (id) => document.getElementById(id);
 const OS = {
-  win: ["Windows", "Northbound-Windows.exe", 'If you see "Windows protected your PC", click More info, then Run anyway.'],
-  mac: ["Mac", "Northbound-Mac.dmg", "Drag Northbound to Applications and open it. When it's blocked, go to System Settings > Privacy & Security, scroll down and click Open Anyway."],
-  linux: ["Linux", "Northbound-Linux.AppImage", 'Before you open it, run <code>chmod +x Northbound-Linux.AppImage</code>. On Ubuntu or Debian you can use the <a href="' + FILES + 'Northbound-Linux.deb">.deb</a> instead.'],
+  win: ["Windows", "Northbound-Installer.exe", 'If you see "Windows protected your PC", click More info, then Run anyway.'],
+  mac: ["Mac", "Northbound-Installer.dmg", "Drag Northbound to Applications and open it. When it's blocked, go to System Settings > Privacy & Security, scroll down and click Open Anyway."],
+  linux: ["Linux", "Northbound-Linux.AppImage", 'Before you open it, run <code>chmod +x Northbound-Linux.AppImage</code>. On Ubuntu or Debian you can use the <a href="' + FILES + 'Northbound-Installer.deb">.deb</a> instead.'],
 };
+let now;
 function pick(os) {
+  now = os;
   $("get").href = FILES + OS[os][1];
   $("get").textContent = "Download for " + OS[os][0];
   $("how").innerHTML = OS[os][2];
@@ -56,6 +58,13 @@ for (const b of document.querySelectorAll("[data-os]")) b.addEventListener("clic
 const ua = navigator.userAgent;
 $("phone").hidden = !(/Android|iPhone|iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1));
 pick(/Windows/.test(ua) ? "win" : /Macintosh|iPhone|iPad/.test(ua) ? "mac" : /Linux|CrOS/.test(ua) ? "linux" : "win");
+// The files as the newest release names them, in case that's not what they're called above
+fetch("https://api.github.com/repos/TheServerFinder/northbound/releases/latest").then((r) => r.json()).then(({ assets }) => {
+  const named = (end) => assets.find((a) => a.name.endsWith(end))?.name;
+  for (const [os, end] of [["win", ".exe"], ["mac", ".dmg"], ["linux", ".AppImage"]]) OS[os][1] = named(end) || OS[os][1];
+  OS.linux[2] = OS.linux[2].replace("Northbound-Installer.deb", named(".deb") || "Northbound-Installer.deb");
+  pick(now);
+}).catch(() => {});
 </script>
 </body>
 </html>

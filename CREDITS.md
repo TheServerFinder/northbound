@@ -42,3 +42,7 @@ Notice for the train horn recordings:
 > LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
+
+## Join codes
+
+noble-secp256k1 by Paul Miller, MIT license (`vendor/secp256k1-LICENSE`).

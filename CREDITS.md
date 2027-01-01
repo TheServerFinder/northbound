@@ -87,3 +87,7 @@ The full license texts lie beside the files in the game folder.
 - **Electron**, MIT license, Copyright (c) Electron contributors, Copyright (c) 2013-2020 GitHub Inc.
 - **Jersey 10**, SIL Open Font License 1.1, Copyright 2023 The Soft Type Project Authors.
 - **VT323**, SIL Open Font License 1.1, Copyright 2011 The VT323 Project Authors.
+
+## Playing by join code
+
+While a join code is open, the maker of Northbound can find that train and come aboard, to help or to look into reports, and may be out of sight while there. Voices are never passed on to somebody who is out of sight.

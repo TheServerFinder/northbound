@@ -9,7 +9,7 @@ Sounds by these people are used in Northbound under the licenses named. All of t
 - **campfire_01.wav** by matucha, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/matucha/sounds/170247/.
 - **Diesel Engine Rattle.wav** by Stevious42, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/Stevious42/sounds/259622/.
 - **Diesel_start_idle2.wav** by phenoxy, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/phenoxy/sounds/195451/.
-- **Car engines, car horn, explosions and coughs** by Joseph Sardin and DenisChardonnet, CC0, https://bigsoundbank.com/.
+- **Car engines, horns, explosions and coughs** by Joseph Sardin, DenisChardonnet, Pierre Sibanarco and Le tiroir du fond, CC0, https://bigsoundbank.com/.
 - **CarAlarm.wav** by Jlew, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/Jlew/sounds/53840/, trimmed.
 - **footsteps on snow .mp3** by soundmary, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), https://freesound.org/people/soundmary/sounds/194981/.
 - **Oculus Audio Pack 01** by Oculus VR, LLC, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), files from https://github.com/facebookincubator/Meta-open-sound, https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/ (files: CLOTHMvmt_MovementWithGear_OS_01, CLOTHMvmt_MovementWithGear_OS_02, CLOTHMvmt_MovementWithGear_OS_03, CREAHmn_GiantDeath_OS_02, CREAHmn_GiantDeath_OS_03, CREAHmn_OgreDeathScream_OS_01, DOORMetl_GarageDoorOpen_OS_01, DOORWood_OfficeDoorClose_OS_01, FEETHmn_ShoeMetalWalk_OS_01, FEETHmn_ShoeMetalWalk_OS_02, FEETHmn_ShoeMetalWalk_OS_03, FEETHmn_ShoeMetalWalk_OS_04, FEETHmn_ShoeMetalWalk_OS_05, GLASBrk_WindowPaneSmallBreak_OS_01, GOREBone_BonesBreaking_OS_01, GOREBone_BonesBreaking_OS_02, GOREBone_BonesBreaking_OS_03, GORESqsh_BloodSquishSlimy_OS_01, GORESqsh_BloodSquishSlimy_OS_02, GORESqsh_BloodSquishSlimy_OS_03, GORESqsh_BloodSquishSlimy_OS_04, HMNBrth_MaleBreathing_OS_01, MACHFan_Fan_LOOP_01, MACHHvac_HVACOff_OS_01, MECHLock_DoorLockKey_OS_01, MECHLock_DoorLockKey_OS_02, MECHLvr_LeverPull_OS_04, MECHLvr_LeverPull_OS_05, MECHLvr_LeverPull_OS_06, METLFric_ScratchCreepy_OS_01, METLImpt_MetalHitSurface_OS_01, METLImpt_MetalHitSurface_OS_04, MOTRSrvo_Servo_OS_02, OBJBook_BookClose_OS_01, OBJLug_CaseClose_OS_01, SWSH_Swoosh_OS_01, SWSH_Swoosh_OS_02, SWSH_Swoosh_OS_03, VOXScrm_FemaleScream_OS_01, WATRPlmb_ValveTurn_OS_01).
@@ -87,7 +87,3 @@ The full license texts lie beside the files in the game folder.
 - **Electron**, MIT license, Copyright (c) Electron contributors, Copyright (c) 2013-2020 GitHub Inc.
 - **Jersey 10**, SIL Open Font License 1.1, Copyright 2023 The Soft Type Project Authors.
 - **VT323**, SIL Open Font License 1.1, Copyright 2011 The VT323 Project Authors.
-
-## Playing by join code
-
-While a join code is open, the maker of Northbound can find that train and come aboard, to help or to look into reports, and may be out of sight while there. Voices are never passed on to somebody who is out of sight.
